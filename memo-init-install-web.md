@@ -1,6 +1,6 @@
+ A) windows <br/>
 
-A) windows <br/>
- 1) ruby 64 <br/>   
+ 1) ruby 64   
  2) sass <br/>
  3) compass <br/>
  4) IDE => netbeans <br/>
